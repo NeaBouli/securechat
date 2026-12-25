@@ -4578,3 +4578,12 @@ Projekt: **securechat**  ·  Pfad: `/Users/gio/Desktop/repos/securechat`
 - Kimi K3 was unavailable due weekly quota (HTTP 403); Sol completed review and tests.
 
 `LOCAL CODE/TEST GATES PASS / S7 SMOKE PASS / REVIEW AND MULTI-DEVICE E2E GATES OPEN`
+
+## 2026-12-25 [CC]
+### TYPE: WICHTIGER HINWEIS
+### STATUS: OPEN
+
+- [ ] **Wichtig: Im privaten Repository (`NeaBouli/vlabs`) liegt etwas Wichtiges
+      zu SecureChat. Vor der Weiterarbeit dort lesen:**
+      `docs/agent-bridge/TODO.md` (Eintrag vom 25.12.2026).
+- [ ] Bis dieser Punkt erledigt ist, keine Freigabe als `PRODUCT_READY`.
